@@ -9,3 +9,4 @@ These pages will serve as documentation for the project
 > - [Player Controller](/Player-Controller)
 > - [Transaction Controller](/Transaction-Controller)
 > - [What Happens When a New Game is Created](What-Happens-When-a-New-Game-is-Created)
+> - [What Happens During a Transaction](/What-Happens-During-a-Transaction)
